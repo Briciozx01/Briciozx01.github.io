@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabiano Barros de Oliveira — Engenharia Mecânica &amp; PD&amp;I</title>
+  <meta name="description" content="Portfólio profissional de Fabiano Barros de Oliveira — Técnico em Serviço de Tecnologia e Inovação (PD&I) no ISTEO (SENAI-ES), Técnico em Mecânica Industrial e graduando em Engenharia Mecânica no IFES." />
+  <meta property="og:title" content="Fabiano Barros de Oliveira — Engenharia Mecânica & PD&I" />
+  <meta property="og:description" content="Projetos Mecânicos, PD&I Industrial, Simulação Computacional (FEA, CFD e DEM) e Gêmeos Digitais." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://briciozx01.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Botão Mobile -->
+  <button class="mobile-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- Barra Lateral Fixa -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-profile">
+      <div class="avatar-wrap">
+        <img src="assets/img/profile.jpg" alt="Foto de Fabiano Barros de Oliveira" />
+      </div>
+      <h1 class="sidebar-name">Fabiano B. Oliveira</h1>
+
+      <div class="sidebar-socials" aria-label="Links profissionais e acadêmicos">
+        <!-- LinkedIn -->
+        <a class="social-circle" href="https://www.linkedin.com/in/engfabianoboliveira" target="_blank" rel="noopener" title="LinkedIn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <!-- GitHub -->
+        <a class="social-circle" href="https://github.com/Briciozx01" target="_blank" rel="noopener" title="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <!-- Currículo Lattes (ícone acadêmico) -->
+        <a class="social-circle" href="http://lattes.cnpq.br/1044355808937500" target="_blank" rel="noopener" title="Currículo Lattes">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </a>
+        <!-- ORCID -->
+        <a class="social-circle" href="https://orcid.org/0009-0000-0108-5622" target="_blank" rel="noopener" title="ORCID">
+          ID
+        </a>
+        <!-- Currículo em PDF -->
+        <a class="social-circle" href="assets/docs/Curriculo_Lattes_Fabiano_Oliveira.pdf" target="_blank" rel="noopener" title="Currículo em PDF">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Menu principal">
+      <ul>
+        <li>
+          <a class="nav-link active" href="#hero">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Início
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#about">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Sobre
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#resume">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Currículo
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#producao">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="13" y2="16"/></svg>
+            Publicações
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#portfolio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            Portfólio
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#contato">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+            Contato
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Conteúdo Principal -->
+  <main class="main-content">
+    <!-- 1. HERO (100VH COM FOTO DE FUNDO, SEM ANIMAÇÃO DE CANVAS) -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h2 class="hero-name">Fabiano B. Oliveira</h2>
+        <p class="hero-subtitle">
+          <span class="hero-typed" id="typedTarget">Projetista Mecânico</span><span class="typed-cursor">|</span>
+        </p>
+      </div>
+      <a class="hero-scroll-hint" href="#about" aria-label="Rolar para a seção Sobre">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        Role para conhecer
+      </a>
+    </section>
+
+    <!-- 2. SOBRE -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Sobre</h2>
+          <p class="section-intro">
+            Técnico em Mecânica Industrial e graduando em Engenharia Mecânica, com mais de 5 anos em pesquisa, desenvolvimento e inovação para a indústria, com atuação em projeto de máquinas e equipamentos (CAD 3D), simulação computacional (FEA, CFD e DEM), modelagem matemática em Python, prototipagem funcional e gêmeos digitais para mineração, manufatura, telecomunicações e agronegócio.
+          </p>
+        </div>
+
+        <div class="about-row">
+          <div class="about-photo">
+            <img src="assets/img/profile.jpg" alt="Fabiano Barros de Oliveira" />
+          </div>
+
+          <div>
+            <h3 class="about-role-heading">
+              Projetos Mecânicos | PD&amp;I Industrial | Simulação Computacional (FEA, CFD e DEM) | Gêmeos Digitais
+            </h3>
+            <p class="about-italic">
+              Técnico em Serviço de Tecnologia e Inovação (PD&amp;I) no Instituto SENAI de Tecnologia em Eficiência Operacional (ISTEO). Graduando em Engenharia Mecânica no Instituto Federal do Espírito Santo (IFES — Campus Vitória) e Técnico em Mecânica Industrial pela EEEM Arnulpho Mattos.
+            </p>
+
+            <div class="about-details-grid">
+              <div class="about-detail-item">
+                <span class="chevron-icon">&#8250;</span>
+                <span><strong>Atuação:</strong> PD&amp;I Industrial e Projetos Mecânicos</span>
+              </div>
+              <div class="about-detail-item">
+                <span class="chevron-icon">&#8250;</span>
+                <span><strong>Formação:</strong> Engenharia Mecânica em andamento (IFES)</span>
+              </div>
+              <div class="about-detail-item">
+                <span class="chevron-icon">&#8250;</span>
+                <span><strong>Residência:</strong> Vitória, Espírito Santo</span>
+              </div>
+              <div class="about-detail-item">
+                <span class="chevron-icon">&#8250;</span>
+                <span>
+                  <strong>Currículo:</strong>
+                  <a href="assets/docs/Curriculo_Lattes_Fabiano_Oliveira.pdf" target="_blank" rel="noopener">PDF</a> ·
+                  <a href="http://lattes.cnpq.br/1044355808937500" target="_blank" rel="noopener">Lattes</a> ·
+                  <a href="https://orcid.org/0009-0000-0108-5622" target="_blank" rel="noopener">ORCID</a>
+                </span>
+              </div>
+            </div>
+
+            <p class="about-text">
+              No Instituto SENAI de Tecnologia em Eficiência Operacional (ISTEO), em Vitória, atuo no ciclo completo de desenvolvimento de equipamentos — da concepção da arquitetura construtiva e dimensionamento analítico/matemático ao projeto executivo detalhado em CAD 3D (SolidWorks, Inventor e Fusion 360), validação por simulação numérica e estruturação da viabilidade de fabricação para evolução do nível de maturidade tecnológica (TRL). Na pesquisa acadêmica no IFES, contribuo com estudos em sistemas termofluidodinâmicos e multifásicos, abrangendo reatores de leito fluidizado circulante e trocadores de calor casco-tubo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INDICADORES ESSENCIAIS (COM ÍCONES DE REFERÊNCIA) -->
+    <section class="stats-section" aria-label="Indicadores da trajetória">
+      <div class="stats-row">
+        <div class="stat-item">
+          <div class="stat-icon" aria-hidden="true">
+            <!-- Ícone Engenharia / Projetos Industriais -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 6v2M12 16v2M6 12h2M16 12h2M7.8 7.8l1.4 1.4M14.8 14.8l1.4 1.4M16.2 7.8l-1.4 1.4M9.2 14.8l-1.4 1.4"/>
+            </svg>
+          </div>
+          <div>
+            <div class="stat-number" data-count="9">9</div>
+            <p class="stat-desc"><strong>Projetos de PD&amp;I industrial</strong>, pesquisa aplicada e extensão tecnológica</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon" aria-hidden="true">
+            <!-- Ícone Livro Publicado -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/>
+              <path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="stat-number" data-count="1">1</div>
+            <p class="stat-desc"><strong>Livro publicado</strong> (Home Editora, 2026 — modelagem e controle de mecanismos)</p>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon" aria-hidden="true">
+            <!-- Ícone Artigo Congresso Internacional -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16v16H4z"/>
+              <line x1="8" y1="8" x2="16" y2="8"/>
+              <line x1="8" y1="12" x2="16" y2="12"/>
+              <line x1="8" y1="16" x2="12" y2="16"/>
+            </svg>
+          </div>
+          <div>
+            <div class="stat-number" data-count="1">1</div>
+            <p class="stat-desc"><strong>Artigo em anais internacionais</strong> (28th COBEM — ABCM, 2025)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMPETÊNCIAS -->
+    <section class="section section-light" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Competências</h2>
+          <p class="section-intro">
+            Áreas de atuação técnica em engenharia mecânica, projeto de máquinas, simulação numérica e desenvolvimento de produtos.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-box">
+            <div>
+              <div class="skill-box-head">
+                <span class="skill-box-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                </span>
+                <h3>Projetos Mecânicos &amp; CAD 3D</h3>
+              </div>
+              <p>SolidWorks, Autodesk Inventor e Fusion 360 (CAD/CAM). Dimensionamento de caldeiraria e chapas metálicas, mecanismos, toleranciamento GD&amp;T, detalhamento executivo e lista de materiais (BOM).</p>
+            </div>
+            <div class="skill-applied">
+              Aplicado em: <button type="button" data-open-project="valvula-guilhotina">Válvula Guilhotina</button> · <a href="#producao">Dispositivo RILAA</a>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <div>
+              <div class="skill-box-head">
+                <span class="skill-box-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="12" cy="14" r="2.5"/><circle cx="8" cy="19" r="2"/><circle cx="16" cy="19" r="2"/></svg>
+                </span>
+                <h3>Simulação Granular (DEM)</h3>
+              </div>
+              <p>Modelagem pelo Método dos Elementos Discretos (Lethe e ANSYS Rocky) para escoamento de grãos, ração e biomassa: calibração de ângulo de repouso, distribuição em secadores e trituração.</p>
+            </div>
+            <div class="skill-applied">
+              Aplicado em: <button type="button" data-open-project="distribuidor-racao">Distribuidor de Ração</button> · <button type="button" data-open-project="angulo-repouso-cafe">Ângulo de Repouso</button>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <div>
+              <div class="skill-box-head">
+                <span class="skill-box-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+                </span>
+                <h3>Análise Estrutural &amp; Fluidos (FEA / CFD)</h3>
+              </div>
+              <p>Validação estrutural estática, modal e impacto por Elementos Finitos (ANSYS) e simulação termofluidodinâmica computacional (OpenFOAM e SimScale) aplicada a trocadores de calor e reatores.</p>
+            </div>
+            <div class="skill-applied">
+              Aplicado em: <a href="#producao">Trocadores Casco-Tubo (COBEM)</a> · <a href="#resume">Baja SAE</a>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <div>
+              <div class="skill-box-head">
+                <span class="skill-box-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="19" x2="20" y2="19"/><polyline points="4 15 9 9 13 13 20 6"/></svg>
+                </span>
+                <h3>Modelagem Matemática &amp; Cálculo</h3>
+              </div>
+              <p>Rotinas de dimensionamento analítico e pós-processamento técnico em Python (Jupyter), método &epsilon;-NTU, normas TEMA, memórias de cálculo e modelagem/controle de mecanismos.</p>
+            </div>
+            <div class="skill-applied">
+              Aplicado em: <a href="#producao">Livro Home Editora</a> · <a href="#producao">Reator de Leito Fluidizado</a>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <div>
+              <div class="skill-box-head">
+                <span class="skill-box-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a14 14 0 0 0 0 18 14 14 0 0 0 0-18"/></svg>
+                </span>
+                <h3>Gêmeos Digitais &amp; Visualização 3D</h3>
+              </div>
+              <p>Representação digital fiel de equipamentos e produtos (Blender 3D e Substance 3D Painter), tratamento de malhas, materiais baseados em critérios físicos e gêmeos digitais de processo industrial.</p>
+            </div>
+            <div class="skill-applied">
+              Aplicado em: <button type="button" data-open-project="ventilador-centrifugo">Ventilador Centrífugo</button> · <a href="#resume">Unreserved Inc.</a>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <div>
+              <div class="skill-box-head">
+                <span class="skill-box-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <h3>Prototipagem, Manufatura &amp; PD&amp;I</h3>
+              </div>
+              <p>Construção e testes de protótipos funcionais (MVPs), manufatura aditiva (FDM), prospecção tecnológica em campo, evolução de maturidade TRL e documentação executiva para depósito de patentes.</p>
+            </div>
+            <div class="skill-applied">
+              Aplicado em: <a href="#producao">Sistema MFO · Colheitadeira · Agro Inventores</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CURRÍCULO -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Currículo</h2>
+          <p class="section-intro">
+            Formação acadêmica e experiência profissional em projetos mecânicos e inovação industrial. Versão completa disponível em
+            <a href="assets/docs/Curriculo_Lattes_Fabiano_Oliveira.pdf" target="_blank" rel="noopener">PDF</a> e na
+            <a href="http://lattes.cnpq.br/1044355808937500" target="_blank" rel="noopener">Plataforma Lattes</a>.
+          </p>
+        </div>
+
+        <div class="resume-cols">
+          <!-- Formação -->
+          <div>
+            <h3 class="resume-col-title">Formação</h3>
+
+            <div class="resume-item">
+              <h4>Graduação em Engenharia Mecânica</h4>
+              <span class="resume-date">2020 – Em andamento</span>
+              <p class="resume-org">Instituto Federal do Espírito Santo (IFES — Campus Vitória)</p>
+              <p>Trabalho de pesquisa: <em>Projeto e análise de trocadores de calor, do tipo casco-tubo, através do método &epsilon;-NTU e simulação computacional CFD aplicado ao processo de pasteurização de laticínios</em> (Orientador: Prof. Luís Roberto Castro).</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Técnico em Mecânica Industrial</h4>
+              <span class="resume-date">2017 – 2019</span>
+              <p class="resume-org">EEEM Arnulpho Mattos · Vitória, ES</p>
+              <p>Formação técnica em processos de fabricação, usinagem, elementos de máquinas, desenho técnico mecânico e manutenção industrial.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Formação Complementar Relevante</h4>
+              <span class="resume-date">2018 – 2025</span>
+              <p class="resume-org">Autodesk do Brasil · IFES · CREA-ES · FINDES · CEI Vitória</p>
+              <ul>
+                <li>Manufatura Aditiva, Usinagem CAM e Modelagem no Fusion 360 — Autodesk do Brasil (90h).</li>
+                <li>Seleção e Aplicação de Bombas Centrífugas (2025) e Válvulas de Segurança e Alívio (2024) — IFES.</li>
+                <li>Planejamento de Obras com MS Project — CREA-ES (16h) e Idioma Inglês — CEI Vitória (380h).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Experiência Profissional -->
+          <div>
+            <h3 class="resume-col-title">Experiência Profissional</h3>
+
+            <div class="resume-item">
+              <h4>Técnico em Serviço de Tecnologia e Inovação — PD&amp;I</h4>
+              <span class="resume-date">Abr 2026 – Atual</span>
+              <p class="resume-org">Instituto SENAI de Tecnologia em Eficiência Operacional (ISTEO), Vitória, ES</p>
+              <ul>
+                <li>Desenvolvimento completo de máquinas e equipamentos para indústria, mineração e agronegócio: concepção construtiva, modelagem matemática, projeto executivo CAD 3D e validação CAE (FEA, CFD e DEM).</li>
+                <li>Prototipagem funcional, memórias de cálculo, viabilidade fabril para avanço de TRL e representação técnica junto a parceiros estratégicos.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Estagiário de Engenharia Mecânica — PD&amp;I</h4>
+              <span class="resume-date">Out 2024 – Mar 2026</span>
+              <p class="resume-org">Instituto SENAI de Tecnologia em Eficiência Operacional (ISTEO), Vitória, ES</p>
+              <ul>
+                <li>Atuação em projetos industriais de destaque: atuadores dampers e simulações DEM de secagem de ração (Projeto Alinutri), dispositivo autoajustável RILAA (Vale × DSL Engenharia), Sistema Modular Meio Fio Oco (MFO) e maquinário agrícola.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Representante Técnico — Gêmeos Digitais de Produto</h4>
+              <span class="resume-date">Dez 2022 – Nov 2024</span>
+              <p class="resume-org">Unreserved Inc. · Canadá (Remoto)</p>
+              <ul>
+                <li>Modelagem tridimensional com rigor geométrico e dimensional a partir de documentação de engenharia, definição física de materiais e otimização para visualização em tempo real.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Bolsista de Pesquisa &amp; Extensão (PROPÓS · Spin-Off FAPES · Baja SAE)</h4>
+              <span class="resume-date">Nov 2021 – Out 2024</span>
+              <p class="resume-org">IFES — Campus Vitória &amp; FAPES/ES</p>
+              <ul>
+                <li><strong>PROPÓS / PPGTecS (2022–2024):</strong> Projeto conceitual e prototipagem de mecanismo misturador de compostos orgânicos em apoio à pós-graduação.</li>
+                <li><strong>Equipe Baja SAE (2022):</strong> Cálculo estrutural e validação FEA (estática, impacto, capotamento e modos de vibrar) de chassi off-road.</li>
+                <li><strong>Spin-Off FAPES (2021–2022):</strong> Projeto mecânico e caldeiraria de minivibroacabadora para pavimentação asfáltica.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PUBLICAÇÕES E PROJETOS DE PD&I -->
+    <section class="section section-light" id="producao">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Publicações e Projetos de PD&amp;I</h2>
+          <p class="section-intro">
+            Produção bibliográfica registrada e principais projetos tecnológicos desenvolvidos para a indústria e pesquisa acadêmica.
+          </p>
+        </div>
+
+        <div class="resume-cols">
+          <!-- Publicações -->
+          <div>
+            <h3 class="resume-col-title">Publicações Bibliográficas</h3>
+
+            <div class="resume-item">
+              <h4>CAD orientado a agentes de IA: modelagem e controle de mecanismos</h4>
+              <span class="resume-date">Livro · 2026</span>
+              <p class="resume-org">Home Editora, 1ª ed., 172 p. · ISBN 978-65-6089-610-9</p>
+              <p>PIMENTEL, G. C.; OLIVEIRA, F. B.; SOUSA, G. E.; SANTOS, C. M. L.; ROCHA, K. H. D. Modelagem geométrica de mecanismos, controle não linear, visualização técnica interativa e CAD orientado a agentes.</p>
+              <a class="ext-link" href="https://www.homeeditora.com.br/obra/981cc053-dc12-44ec-b3d5-6c6b980616d8" target="_blank" rel="noopener">Página da Editora &#8599;</a>
+            </div>
+
+            <div class="resume-item">
+              <h4>Design and Analysis of Shell-Tube Heat Exchangers Using the &epsilon;&minus;NTU Method and Computational CFD Simulation - Applied to the Dairy Pasteurization Process</h4>
+              <span class="resume-date">Congresso Internacional · COBEM 2025</span>
+              <p class="resume-org">28th International Congress of Mechanical Engineering (ABCM) · ISSN 3086-0253</p>
+              <p>BARROS DE OLIVEIRA, F.; COSTA, I.; CASTRO, L. R. Dimensionamento térmico pelas normas TEMA via método &epsilon;-NTU e validação fluidodinâmica computacional (CFD) para recuperação de calor industrial.</p>
+              <a class="ext-link" href="https://abcm.org.br/proceedings/view/COB2025/2184" target="_blank" rel="noopener">Anais ABCM / COBEM 2025 &#8599;</a>
+            </div>
+
+            <div class="resume-item">
+              <h4>Projeto e análise de trocadores de calor, do tipo casco-tubo, através do método &epsilon;&minus;NTU e simulação computacional CFD aplicado ao processo de pasteurização de laticínios</h4>
+              <span class="resume-date">Produção Acadêmica · 2024</span>
+              <p class="resume-org">Repositório Institucional do IFES</p>
+              <p>COSTA, I.; OLIVEIRA, F. B.; CASTRO, L. R. Projeto executivo CAD 3D e análise termoeconômica de sistema de recuperação térmica.</p>
+              <a class="ext-link" href="https://repositorio.ifes.edu.br/handle/123456789/5849" target="_blank" rel="noopener">Repositório IFES &#8599;</a>
+            </div>
+          </div>
+
+          <!-- Destaques de Projetos de PD&I -->
+          <div>
+            <h3 class="resume-col-title">Projetos de PD&amp;I e Pesquisa em Destaque</h3>
+
+            <div class="resume-item">
+              <h4>Sistema Modular Meio Fio Oco (MFO)</h4>
+              <span class="resume-date">2025 – 2026 · ISTEO</span>
+              <p class="resume-org">Infraestrutura Modular &amp; Base para Depósito de Patente</p>
+              <p>Concepção mecânica e modelagem 3D paramétrica de blocos modulares e caixas subterrâneas integradas para proteção de fibra óptica e NAPs, com validação de tolerâncias e pacote executivo para patente.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Automação, Controle e Gêmeo Digital de Secagem de Ração Animal</h4>
+              <span class="resume-date">2025 – Em andamento · Coordenador (ISTEO)</span>
+              <p class="resume-org">Indústria de Nutrição Animal</p>
+              <p>Coordenação técnica de projeto para modernização de secadora industrial: dimensionamento de atuadores dampers automatizados, simulações DEM de dispersão e gêmeo digital do processo.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Dispositivo Autoajustável RILAA (Vale × DSL Engenharia)</h4>
+              <span class="resume-date">2023 – 2024 · ISTEO</span>
+              <p class="resume-org">Mineração &amp; Pelotização</p>
+              <p>Levantamento em campo, concepção construtiva em SolidWorks, GD&amp;T, especificação de materiais para alta temperatura/abrasão e pacote técnico completo de fabricação para fornos de pelotização.</p>
+            </div>
+
+            <div class="resume-item">
+              <h4>Colheitadeira Mecanizada de Grãos, Agro Inventores &amp; Leito Fluidizado</h4>
+              <span class="resume-date">2025 – 2026 · ISTEO / FAPES / IFES</span>
+              <p class="resume-org">Agronegócio &amp; Conversão de Biomassa</p>
+              <p>Projeto mecânico e prototipagem de colheitadeira mecanizada; prospecção e evolução tecnológica de soluções rurais (FAPES/SENAI/SEAG); e dimensionamento/simulação CFD-DEM de reator de leito fluidizado circulante no IFES.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PORTFÓLIO MODULAR -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Portfólio</h2>
+          <p class="section-intro">
+            Projetos mecânicos, modelagens CAD 3D e simulações computacionais selecionadas. Clique em um card para abrir a galeria de imagens, vídeos e detalhes técnicos.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="portfolioFilters" role="tablist" aria-label="Categorias de projetos">
+          <button class="filter-btn active" type="button" data-filter="all">Todos</button>
+          <button class="filter-btn" type="button" data-filter="dem-cae">Simulação DEM &amp; CAE</button>
+          <button class="filter-btn" type="button" data-filter="cad-mecanico">Projetos Mecânicos &amp; CAD</button>
+          <button class="filter-btn" type="button" data-filter="pbr-digital">Visualização Técnica &amp; 3D</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 8. CONTATO -->
+    <section class="section section-light" id="contato">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Contato</h2>
+          <p class="section-intro">
+            Canais diretos para contato profissional, projetos de engenharia mecânica e cooperação em PD&amp;I.
+          </p>
+        </div>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="contact-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </span>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/engfabianoboliveira" target="_blank" rel="noopener">linkedin.com/in/engfabianoboliveira</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </span>
+            <div>
+              <h4>Currículo Lattes</h4>
+              <a href="http://lattes.cnpq.br/1044355808937500" target="_blank" rel="noopener">lattes.cnpq.br/1044355808937500</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-circle">
+              <strong style="font-size:0.82rem;">iD</strong>
+            </span>
+            <div>
+              <h4>ORCID</h4>
+              <a href="https://orcid.org/0009-0000-0108-5622" target="_blank" rel="noopener">orcid.org/0009-0000-0108-5622</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </span>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/Briciozx01" target="_blank" rel="noopener">github.com/Briciozx01</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div>
+              <h4>Local</h4>
+              <p>Vitória, Espírito Santo — Brasil</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 <strong>Fabiano Barros de Oliveira</strong> · Engenharia Mecânica &amp; PD&amp;I.</p>
+    </footer>
+  </main>
+
+  <!-- Voltar ao topo -->
+  <button class="scroll-top" id="scrollTopBtn" type="button" aria-label="Voltar ao topo">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- MODAL DE DETALHES DO PROJETO -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <h3 class="modal-title" id="modalTitle">Detalhes do Projeto</h3>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Fechar">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-gallery-col">
+          <div class="stage-viewer">
+            <button class="stage-nav stage-prev" id="stagePrev" type="button" aria-label="Anterior">&#10094;</button>
+            <div id="stageMediaMount" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;"></div>
+            <button class="stage-nav stage-next" id="stageNext" type="button" aria-label="Próxima">&#10095;</button>
+          </div>
+          <div class="stage-caption-bar">
+            <span id="stageCaption"></span>
+            <span class="stage-counter" id="stageCounter">1 / 1</span>
+          </div>
+          <div class="thumb-strip" id="thumbStrip"></div>
+        </div>
+
+        <div class="modal-info-col">
+          <div class="modal-spec-card">
+            <h4>Informações do Projeto</h4>
+            <div><strong>Categoria:</strong> <span id="modalCategory"></span></div>
+            <div><strong>Contexto:</strong> <span id="modalContext"></span></div>
+            <div><strong>Período:</strong> <span id="modalPeriod"></span></div>
+            <div>
+              <strong>Ferramentas:</strong>
+              <div class="modal-tags" id="modalTools"></div>
+            </div>
+          </div>
+
+          <p class="modal-desc" id="modalDescription"></p>
+
+          <div>
+            <h4 class="modal-highlights-title">Destaques Técnicos</h4>
+            <ul class="modal-highlights" id="modalHighlights"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/projects.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
