@@ -1,6 +1,6 @@
-# Portfólio Técnico — Fabiano Barros de Oliveira (`briciozx01.github.io`)
+# Portfólio Técnico — Fabiano Barros de Oliveira (`engfboliveira.github.io`)
 
-Portfólio profissional de Engenharia Mecânica, Pesquisa, Desenvolvimento & Inovação (PD&I) e Simulação Computacional (CAD · FEA · CFD · DEM), publicado em **[https://briciozx01.github.io/](https://briciozx01.github.io/)**.
+Portfólio profissional de Engenharia Mecânica, Pesquisa, Desenvolvimento & Inovação (PD&I) e Simulação Computacional (CAD · FEA · CFD · DEM), publicado em **[https://engfboliveira.github.io/](https://engfboliveira.github.io/)**.
 
 ## Como adicionar novos projetos no futuro
 
