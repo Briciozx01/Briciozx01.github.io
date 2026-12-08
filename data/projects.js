@@ -368,5 +368,173 @@ window.PORTFOLIO_PROJECTS = [
         caption: "Etapa 5 — Criação de camadas de materiais físicos (metal, rugosidade e normais 4K) no Adobe Substance 3D Painter"
       }
     ]
+  },
+  {
+    id: "rilaa",
+    code: "PRJ-06",
+    categoryKey: "cad-mecanico",
+    categoryLabel: "Projeto Mecânico & Detalhamento Executivo",
+    title: "RILAA — Régua Independente Lamelar Auto Ajustável",
+    subtitle: "Engenharia mecânica em SolidWorks, 3 variantes de acionamento elástico e detalhamento executivo para fornos de pelotização",
+    context: "ISTEO (SENAI-ES) · Vale S.A. × DSL Engenharia",
+    period: "2023 – 2024",
+    role: "Projetista Mecânico (Modelagem 3D, GD&T, Vistas Explodidas e Pacote de Fabricação)",
+    cover: "assets/projects/rilaa/cover.jpg",
+    summary:
+      "Desenvolvimento mecânico completo em SolidWorks de dispositivo autoajustável (versões RILAA-MH, RILAA-ML e RILAA-MT) para interface comporta-grelhas de fornos de pelotização, incluindo montagem modular em série de 4 metros e detalhamento 2D para fabricação.",
+    description:
+      "Executado no Instituto SENAI de Tecnologia (ISTEO) em parceria com Vale S.A. e DSL Engenharia, o projeto RILAA visou otimizar operação, manutenção e segurança na interface do conjunto comporta e grelhas de fornos de pelotização de minério de ferro. Foram modeladas três concepções construtivas completas — RILAA-MH (mola helicoidal DIN 2098 com guias e haste), RILAA-ML (feixe de mola tipo lâmina) e RILAA-MT (mola de torção) — além de mecanismo limitador de curso linear/angular, especificação de elementos normalizados DIN, bicos graxeiros estratégicos, vistas explodidas com balões e folhas executivas A3/A4 com BOM, culminando na montagem em série de 10 módulos (4.000 mm).",
+    highlights: [
+      "Três arquiteturas completas em SolidWorks 2023: RILAA-MH (mola helicoidal DIN 2098), RILAA-ML (mola lâmina) e RILAA-MT (mola de torção), com mecanismo limitador ajustável.",
+      "Detalhamento executivo integral para fabricação e caldeiraria em formatos A3/A4 com especificação de soldagem, tolerâncias dimensionais (DIN 509 / ajustes H11), vistas explodidas e listas de materiais (BOM).",
+      "Integração modular em série de 10 unidades independentes totalizando 4.000 mm (4 m) de extensão operacional no forno de pelotização."
+    ],
+    tools: ["SolidWorks", "GD&T", "Normas DIN", "Caldeiraria & Soldagem", "Detalhamento 2D / BOM", "Mineração"],
+    media: [
+      {
+        type: "image",
+        src: "assets/projects/rilaa/cover.jpg",
+        caption: "Montagem principal RILAA-MH (Mola Helicoidal DIN 2098) com mecanismo limitador, base fixa e lâmina independente"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/montagem-serie-10-modulos.jpg",
+        caption: "Montagem modular em série composta por 10 conjuntos RILAA-MH lado a lado (comprimento total de 4.000 mm)"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/vista-explodida-rilaa-mh.jpg",
+        caption: "Vista explodida completa do modelo RILAA-MH com balões enumerados para montagem e manutenção"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/dispositivo-mola-helicoidal.jpg",
+        caption: "Subconjunto autoajustável RILAA-MH: mola helicoidal DIN 2098, guias usinadas, haste e engate articulado"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/mecanismo-limitador.jpg",
+        caption: "Mecanismo limitador ajustável responsável pela limitação linear/angular e atenuação de esforços"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/conjunto-base-lamina.jpg",
+        caption: "Subconjunto estrutural de caldeiraria: base fixa, lâmina independente e bases de junção"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/montagem-rilaa-ml.jpg",
+        caption: "Variante construtiva RILAA-ML equipada com elemento elástico de mola tipo lâmina (feixe de mola)"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/vista-explodida-rilaa-ml.jpg",
+        caption: "Vista explodida com balões de identificação da variante RILAA-ML"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/montagem-rilaa-mt.jpg",
+        caption: "Variante construtiva RILAA-MT projetada com sistema de mola de torção e retorno ajustável"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/vista-explodida-rilaa-mt.jpg",
+        caption: "Vista explodida com balões de identificação da variante RILAA-MT"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/desenho-tecnico-rilaa-mh.jpg",
+        caption: "Folha de detalhamento executivo 2D da montagem principal RILAA-MH com limites de curso e lista de materiais"
+      },
+      {
+        type: "image",
+        src: "assets/projects/rilaa/desenho-tecnico-conjunto-4m.jpg",
+        caption: "Folha de detalhamento geral da montagem em série de 10 unidades (4.000 mm)"
+      }
+    ]
+  },
+  {
+    id: "filtro-manga",
+    code: "PRJ-07",
+    categoryKey: "dem-cae",
+    categoryLabel: "Projeto CAD & Análise Estrutural FEA",
+    title: "Filtro de Manga Industrial — Projeto CAD & Validação Estrutural FEA",
+    subtitle: "Modelagem mecânica em SolidWorks, otimização com contraventamento e memorial de cálculo FEA no SimScale (NBR 8800 / AWS D1.1)",
+    context: "Projeto Estrutural & Equipamento Industrial · ENPRO Jr. (Serra, ES)",
+    period: "Março 2025",
+    role: "Projetista Mecânico & Analista Estrutural FEA",
+    cover: "assets/projects/filtro-manga/cover.jpg",
+    summary:
+      "Projeto mecânico 3D em SolidWorks e análise estrutural por Elementos Finitos (SimScale) da base metálica contraventada em aço ASTM A36 para suporte de filtro de manga industrial de 516 kg, validada pelas normas NBR 8800:2008, NBR 8681:2003 e AWS D1.1.",
+    description:
+      "Elaborado em conjunto com a equipe técnica para validação estrutural de um filtro de manga industrial (massa nominal de 516 kg; carga de projeto de 5,57 kN considerando 10% de acréscimo operacional). Após identificar concentrações de tensão na iteração inicial sem contraventamento (pico de 227,1 MPa), projetou-se a Revisão 2 em aço ASTM A36 (Fy = 250 MPa) incorporando contraventamento diagonal, cantoneiras de apoio e sapatas reforçadas chumbadas ao solo. A validação FEA com malha tetraédrica no SimScale reduziu a tensão máxima nas faces de apoio para 35,33 MPa (fator de confiabilidade FC ≈ 3,47 frente à tensão admissível de 125 MPa) e limitou o deslocamento máximo a 0,491 mm.",
+    highlights: [
+      "Redesenho estrutural (Revisão 2) com introdução de contraventamento metálico em aço ASTM A36, reduzindo drasticamente os picos de Von Mises frente à revisão inicial sem travamento.",
+      "Validação estática FEA no SimScale sob carga distribuída de 5,57 kN: tensão máxima de 35,33 MPa nas interfaces de apoio (FC ≈ 3,47; FS = 2) e deslocamento máximo de 0,491 mm.",
+      "Memorial de cálculo completo e folhas executivas de fabricação em conformidade com NBR 8800:2008, NBR 8681:2003 e recomendações de soldagem AWS D1.1."
+    ],
+    tools: ["SolidWorks", "SimScale (FEA)", "Estruturas Metálicas", "NBR 8800 / AWS D1.1", "Memorial de Cálculo", "ASTM A36"],
+    media: [
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/cover.jpg",
+        caption: "Montagem completa do Filtro de Manga industrial com câmara filtrante, bocais, tremonha e base metálica"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/estrutura-metalica-contraventada.jpg",
+        caption: "Revisão 2 — Estrutura metálica de suporte em tubos quadrados, cantoneiras, contraventamento diagonal e sapatas soldadas"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/fea-von-mises-isometrica.jpg",
+        caption: "Análise FEA (SimScale) — Mapa isométrico de tensões de Von Mises na estrutura contraventada (35,33 MPa nas faces de apoio)"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/fea-von-mises-frontal.jpg",
+        caption: "Análise FEA (SimScale) — Vista frontal das tensões de Von Mises (escala ampliada 20×)"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/fea-deslocamento-isometrica.jpg",
+        caption: "Análise FEA — Magnitude de deslocamento isométrica (máximo de 0,491 mm sob carga de 5,57 kN)"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/fea-deslocamento-frontal.jpg",
+        caption: "Análise FEA — Vista frontal da deformada e distribuição de deslocamentos nos pórticos"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/fea-deslocamento-detalhe.jpg",
+        caption: "Detalhe das regiões de maior deslocamento nas cantoneiras superiores de apoio do filtro"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/condicoes-contorno-apoios.jpg",
+        caption: "Condições de contorno FEA — Restrições fixas de engastamento nas sapatas com parafusos chumbadores"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/condicoes-contorno-carga.jpg",
+        caption: "Condições de contorno FEA — Aplicação da carga distribuída uniforme de 5,57 kN nas cantoneiras de apoio"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/fea-comparativo-sem-contraventamento.jpg",
+        caption: "Comparativo de engenharia (Revisão 1 sem contraventamento) — Pico de 227,1 MPa que motivou o reforço estrutural"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/estrutura-revisao-inicial.jpg",
+        caption: "Geometria estrutural inicial (Revisão 1) anterior à inserção dos perfis de contraventamento"
+      },
+      {
+        type: "image",
+        src: "assets/projects/filtro-manga/conjunto-filtro-superior.jpg",
+        caption: "Subconjunto superior do Filtro de Manga (516 kg) utilizado para definição das cargas estáticas de projeto"
+      }
+    ]
   }
 ];
